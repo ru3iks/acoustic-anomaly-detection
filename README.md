@@ -2,7 +2,7 @@
 
 An unsupervised autoencoder that detects machine faults from sound alone. It is trained only on a healthy machine, so it needs no fault labels, and it uses a feature pipeline designed to run one frame at a time on embedded hardware.
 
-Built by team **Dihgu Kaka Ki Chai** for an Arduino UNO Q edge-AI challenge (Aug 2026).
+Built by team **Dihgu Kaka Ki Chai** for the Arduino Physical AI Challenge India 2026.
 
 📄 **[Read the technical report (PDF)](docs/Acoustic_Anomaly_Detection_Report.pdf)**
 
@@ -37,4 +37,4 @@ Section 3.2 of the report explains why capture runs on an ESP32 rather than the 
 
 Achyuth · Arihant Randhawa · Diganta Das · Nirja Parhi
 
-**My role (Arihant):** proposed the project as an offshoot of my speech-denoising work, oversaw data collection and hardware testing on the loudspeaker replay rig, and wrote the technical report.
+**My role (Arihant):** proposed the project, oversaw data collection and hardware testing on the loudspeaker replay rig, and wrote the technical report.
